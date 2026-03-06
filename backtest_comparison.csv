@@ -1,0 +1,13 @@
+Metric,No Controls,With Controls
+Total Signals Generated,36,36
+Trades Executed,36,36
+Trades Rejected (Risk),0,0
+Rejection Rate,0.00%,0.00%
+Final Balance,"$13,510.00","$27,550.00"
+Total Return ($),"$3,510.00","$17,550.00"
+Total Return (%),35.10%,175.50%
+Win Rate (%),72.22%,72.22%
+Max Drawdown (%),-1.43%,-5.03%
+Sharpe Ratio,11.28,11.25
+Largest Single Loss,$-160.00,$-800.00
+Avg P&L per Trade,$97.50,$487.50
